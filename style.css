@@ -1,0 +1,38 @@
+body{
+
+    background-color: black;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    height: 100vh;
+    width: 100vw;
+}
+
+#list{
+
+    height: 50px;
+    width: 400px;
+    background-color: cornsilk;
+    font-weight: bolder;
+}
+
+
+.subbut{
+
+    padding: 10px;
+    width: 150px;
+    background-color: red;
+    font-weight: bolder;
+    font-size: 20px;
+    margin: 20px;
+    position: relative;
+    left: 100px;
+}
+
